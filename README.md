@@ -101,8 +101,8 @@ Open your browser and go to: **http://127.0.0.1:5000**
 - [happy](output/happy.wav)
 - [neutral](output/neutral.wav)
 
-Or listen here:
-👉 ![Demo](assets/Recording-demo.mp4)
+OR  
+👉 [Watch Demo](https://drive.google.com/drive/folders/1gOc9C7M_vgAqqgq_8POpFF5uc53x6Re6?usp=sharing)
 
 ## 🧠 How It Works
 
