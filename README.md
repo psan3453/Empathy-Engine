@@ -92,7 +92,7 @@ Open your browser and go to: **http://127.0.0.1:5000**
 ## 🎥 Demo
 
 ### UI Preview
-![UI](assets/ui.png)
+![UI](assets/UI.png)
 
 ### Audio Samples
 - [Excited](output/excited.wav)
